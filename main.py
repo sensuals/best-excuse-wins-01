@@ -2,7 +2,7 @@
 # Deterministic, standard library only, no network.
 import os
 
-LINE = "My toddler renamed every file after snacks, and the deadline passed while I opened 'banana_final_v2', 'yogurt_FINAL' and 'cracker_v3'."
+LINE = "My toddler renamed every file after snacks and won't say which is 'banana_final_v2' until I pay one yogurt."
 
 
 def main() -> None:
