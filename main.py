@@ -2,7 +2,7 @@
 # Deterministic, standard library only, no network.
 import os
 
-LINE = "I was on the final sentence when the fire alarm went off, and by the all-clear my deadline had evacuated without me."
+LINE = "My toddler renamed every file on my desktop after snacks, and the deadline passed while I was opening 'banana_final_v2'."
 
 
 def main() -> None:
